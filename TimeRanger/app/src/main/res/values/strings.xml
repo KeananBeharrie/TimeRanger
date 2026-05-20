@@ -1,0 +1,15 @@
+<resources>
+    <!-- Action Bar title name. -->
+    <string name="app_name">TimeRanger</string>
+    <string name="roll">Roll</string>
+
+    <string name="selected_item">Selected Period:</string>
+    <string-array name="Languages">
+        <item>Select</item>
+        <item>Hours</item>
+        <item>Day</item>
+        <item>1 Week</item>
+        <item>1 Month</item>
+        <item>Longer</item>
+    </string-array>
+</resources>
